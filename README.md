@@ -1,7 +1,3 @@
-<img src="./whispertgx.svg" width="100%" alt="Whispertgx" />
+<img src="https://github.com/Whispertgx/Whispertgx/raw/5cdb9c92ac0f1d3a3c35eff0bb6b45fd75e4874c/whispertgx.svg" width="100%" alt="Whispertgx — Signals and wireless systems" />
 
-I build Python experiments to explore how wireless signals travel and what receivers hear.
-
-**[Signal Lab](https://github.com/Whispertgx/signal-lab)**　Change the sampling rate and watch a sine wave turn into its alias.
-
-**[WaveLink](https://github.com/Whispertgx/wavelink)**　Trace a signal through a multipath channel to an OFDM receiver.
+I built **[Signal Lab](https://github.com/Whispertgx/signal-lab)** to visualize signals and **[WaveLink](https://github.com/Whispertgx/wavelink)** to simulate how they travel.
