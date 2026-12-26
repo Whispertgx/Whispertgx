@@ -3,6 +3,7 @@
 <style>svg{color:#17212d} .accent{fill:#3066d7} @media(prefers-color-scheme:dark){svg{color:#e6edf3}.accent{fill:#83acff}}</style>
 <text x="6" y="102" fill="currentColor" font-family="Georgia,serif" font-size="76" letter-spacing="-3">Palpitate<tspan class="accent">.</tspan></text>
 <text x="11" y="146" fill="currentColor" font-family="monospace" font-size="15" letter-spacing="3.3">SIGNALS &amp; SYSTEMS</text>
+<g transform="translate(0 34) scale(1 .75)">
 <g fill="none" stroke="currentColor" stroke-width="1.25">
 <path opacity="0.17" d="M350 98 C435 98 456 98 520 103 S616 219 677 91 S762 -62 823 88 S905 98 958 98"/>
 <path opacity="0.19" d="M350 98 C435 98 456 99.92307692307692 520 100.11538461538461 S616 213.73076923076923 677 92.5 S762 -54.46153846153846 823 88.84615384615384 S905 98 958 98"/>
@@ -33,4 +34,5 @@
 <path opacity="0.75" d="M350 98 C435 98 456 148 520 28 S616 82 677 130 S762 134 823 110 S905 98 958 98"/>
 </g>
 <path fill="none" stroke="#5286f4" stroke-width="2.3" d="M350 98 C435 98 456 148 520 28 S616 82 677 130 S762 134 823 110 S905 98 958 98"/>
+</g>
 </svg>
