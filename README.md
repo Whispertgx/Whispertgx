@@ -1,7 +1,7 @@
-<img src="https://github.com/Palpitate-kkkk/Palpitate-kkkk/raw/ed06d1657c45fb5b4e3896a6e0e9b86999579bfb/signal.svg" width="100%" alt="Palpitate — Signals and Systems" />
+<img src="./whispertgx.svg" width="100%" alt="Whispertgx" />
 
-I build interactive experiments in Python to see how signals change as they travel.
+I build Python experiments to explore how wireless signals travel and what receivers hear.
 
-[**Signal Lab**](https://github.com/Palpitate-kkkk/signal-lab)　What happens when you sample a wave too slowly?
+**[Signal Lab](https://github.com/Whispertgx/signal-lab)**　Change the sampling rate and watch a sine wave turn into its alias.
 
-[**WaveLink**](https://github.com/Palpitate-kkkk/wavelink)　How does an OFDM receiver handle echoes?
+**[WaveLink](https://github.com/Whispertgx/wavelink)**　Trace a signal through a multipath channel to an OFDM receiver.
