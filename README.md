@@ -12,8 +12,8 @@ I’m an engineering student building wireless simulations and tools for explori
 
 <p align="center">
   <a href="https://whispertgx.github.io/GitScope/">GitScope demo ↗</a>
-  &nbsp; · &nbsp;
-  <a href="https://whispertgx.github.io/FieldLab/?example=double">Double slit ↗</a>
-  &nbsp; · &nbsp;
-  <a href="https://x.com/Whispertgx">X @Whispertgx ↗</a>
+  ·
+  <a href="https://whispertgx.github.io/FieldLab/?example=double">FieldLab demo ↗</a>
+  ·
+  <a href="https://x.com/Whispertgx">X ↗</a>
 </p>
