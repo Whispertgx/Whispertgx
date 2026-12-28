@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="540" height="176" viewBox="0 0 540 176" role="img" aria-labelledby="name about">
+<title id="name">GitScope</title>
+<desc id="about">Code dependencies. NODE.JS   /   AST</desc>
+<style>@media(max-width:280px){.topic{display:none}.word{transform:translate(-9px,-51px) scale(1.45)}.legend{transform:translate(-11px,68px) scale(1.5)}}</style>
+<defs>
+<radialGradient id="glow" >
+<stop offset="0" stop-color="#8de2bc" stop-opacity="0.135"/>
+<stop offset="1" stop-color="#8de2bc" stop-opacity="0"/>
+</radialGradient>
+<clipPath id="edge">
+<rect x=".8" y=".8" width="538.4" height="174.4" rx="16"/>
+</clipPath>
+</defs>
+<g clip-path="url(#edge)">
+<rect width="540" height="176" fill="#101b29"/>
+<ellipse cx="430" cy="88" rx="183" ry="140" fill="url(#glow)"/>
+<path fill="none" d="M316 0v176M334 0v176M352 0v176M370 0v176M388 0v176M406 0v176M424 0v176M442 0v176M460 0v176M478 0v176M496 0v176M514 0v176M532 0v176M310 7h230M310 25h230M310 43h230M310 61h230M310 79h230M310 97h230M310 115h230M310 133h230M310 151h230M310 169h230" stroke="#cde8ff" stroke-width="0.8" opacity="0.073" />
+<g class="diagram">
+<path fill="none" d="M333 86L381 126" stroke="#69958d" stroke-width="1.6" opacity="1" />
+<path fill="#69958d" d="M373.3 119.6 369.7 111.4 364.6 117.5Z" />
+<path fill="none" d="M376 44L381 126" stroke="#69958d" stroke-width="1.6" opacity="1" />
+<path fill="#69958d" d="M380.4 116 383.9 107.8 375.9 108.3Z" />
+<path fill="none" d="M376 44L425 77" stroke="#91edbf" stroke-width="3" opacity="1" />
+<path fill="#91edbf" d="M416.7 71.4 412.3 63.6 407.8 70.3Z" />
+<path fill="none" d="M381 126L442 145" stroke="#69958d" stroke-width="1.6" opacity="1" />
+<path fill="#69958d" d="M432.5 142 426 135.8 423.6 143.5Z" />
+<path fill="none" d="M381 126L425 77" stroke="#69958d" stroke-width="1.6" opacity="1" />
+<path fill="#69958d" d="M418.3 84.4 410 87.7 415.9 93.1Z" />
+<path fill="none" d="M425 77L476 32" stroke="#69958d" stroke-width="1.6" opacity="1" />
+<path fill="#69958d" d="M468.5 38.6 459.9 40.9 465.1 46.9Z" />
+<path fill="none" d="M476 32L498 105" stroke="#69958d" stroke-width="1.6" opacity="1" />
+<path fill="#69958d" d="M495.1 95.4 496.6 86.6 489 88.9Z" />
+<path fill="none" d="M425 77L498 105" stroke="#91edbf" stroke-width="3" opacity="1" />
+<path fill="#91edbf" d="M488.7 101.4 482.6 94.8 479.8 102.3Z" />
+<path fill="none" d="M442 145L498 105" stroke="#69958d" stroke-width="1.6" opacity="1" />
+<path fill="#69958d" d="M489.9 110.8 481 112.2 485.7 118.7Z" />
+<path fill="none" d="M333 86L376 44" stroke="#91edbf" stroke-width="3" opacity="1" />
+<path fill="#91edbf" d="M368.8 51 360.3 53.7 365.9 59.4Z" />
+<circle cx="333" cy="86" r="9" fill="#85dfb2" opacity="1" stroke="#ccffe4" stroke-width="2.2"/>
+<circle cx="333" cy="86" r="3.4" fill="#0b131e" opacity="1" />
+<circle cx="376" cy="44" r="9" fill="#85dfb2" opacity="1" stroke="#ccffe4" stroke-width="2.2"/>
+<circle cx="376" cy="44" r="3.4" fill="#0b131e" opacity="1" />
+<circle cx="381" cy="126" r="9" fill="#153732" opacity="1" stroke="#69958d" stroke-width="2.2"/>
+<circle cx="425" cy="77" r="9" fill="#85dfb2" opacity="1" stroke="#ccffe4" stroke-width="2.2"/>
+<circle cx="425" cy="77" r="3.4" fill="#0b131e" opacity="1" />
+<circle cx="442" cy="145" r="9" fill="#153732" opacity="1" stroke="#69958d" stroke-width="2.2"/>
+<circle cx="476" cy="32" r="9" fill="#153732" opacity="1" stroke="#69958d" stroke-width="2.2"/>
+<circle cx="498" cy="105" r="9" fill="#85dfb2" opacity="1" stroke="#ccffe4" stroke-width="2.2"/>
+<circle cx="498" cy="105" r="3.4" fill="#0b131e" opacity="1" />
+<circle cx="425" cy="77" r="17" fill="none" opacity="0.8" stroke="#89d9af" stroke-width="1.5"/>
+</g>
+<g class="legend">
+<text x="25" y="41" font-family="SFMono-Regular,Consolas,&quot;Liberation Mono&quot;,monospace" font-size="15" fill="#8de2bc" font-weight="500" letter-spacing="1.35">NODE.JS   /   AST</text>
+</g>
+<g class="word">
+<text x="24" y="94" font-family="-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Arial,sans-serif" font-size="36" fill="#edf4f7" font-weight="600" letter-spacing="-.9">GitScope</text>
+</g>
+<g class="topic">
+<text x="25" y="135" font-family="-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Arial,sans-serif" font-size="20" fill="#c5d3df" >Code dependencies</text>
+</g>
+<circle cx="505" cy="28" r="15" fill="#122130" opacity="0.92" />
+<path fill="none" d="M499 34l13-13m-12 0h12v12" stroke="#8de2bc" stroke-width="2" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x=".8" y=".8" width="538.4" height="174.4" rx="16" fill="none" stroke="#354154" stroke-width="1.6"/>
+</g>
+</svg>
